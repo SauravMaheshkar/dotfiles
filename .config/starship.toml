@@ -1,6 +1,6 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
-# Set palette to 
+# Set palette to
 palette = "catppuccin_mocha"
 add_newline = true
 
@@ -12,8 +12,9 @@ error_symbol = "[[🐕](red) ❯](sky)"
 disabled = true
 
 [git_branch]
+symbol = ""
 style = "sky"
-format =  '[$symbol$branch(:$remote_branch)]($style)'
+format =  '[$branch(:$remote_branch)]($style)'
 
 # Captppuccin Mocha Theme
 # Source: https://github.com/catppuccin/starship/blob/main/themes/mocha.toml
