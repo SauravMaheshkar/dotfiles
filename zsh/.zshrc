@@ -20,9 +20,6 @@ eval "$(starship init zsh)"
 # source fzf
 source <(fzf --zsh)
 
-# source zoxide
-eval "$(zoxide init zsh --cmd cd)"
-
 # helper scripts
 nvim-clean() {
   rm -rf ~/.local/share/nvim/lazy/mason.nvim \
@@ -41,3 +38,6 @@ export PATH="$BUN_INSTALL/bin:$PATH"
 
 # hf-cli
 export PATH="$HOME/.local/bin:$PATH"
+
+# source zoxide (must be initialized last)
+eval "$(zoxide init zsh --cmd cd)"
