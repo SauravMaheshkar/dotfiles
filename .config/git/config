@@ -6,6 +6,8 @@
 	gpgsign = true
 [core]
 	excludesFile = ~/.config/git/.gitignore
+	fsmonitor = true
+	untrackedCache = true
 [gpg]
 	program = /opt/homebrew/bin/gpg
 	format = ssh
