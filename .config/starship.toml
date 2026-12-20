@@ -1,8 +1,8 @@
 "$schema" = "https://starship.rs/config-schema.json"
 
-# Set palette to 
 palette = "catppuccin_mocha"
 add_newline = true
+command_timeout = 1000
 
 [character]
 success_symbol = "[[🐕](green) ❯](sky)"
