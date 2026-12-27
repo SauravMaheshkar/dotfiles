@@ -46,6 +46,20 @@ install_macos_packages() {
   echo "Successfully installed pkgs"
 }
 
+install_claude_mcp_servers() {
+  if ! command -v claude &>/dev/null; then
+    echo "Claude Code is not installed, skipping MCP servers"
+    return 0
+  fi
+
+  if claude mcp get dashboard &>/dev/null; then
+    echo "dashboard MCP server is already configured"
+    return 0
+  fi
+
+  claude mcp add --scope user --transport http dashboard https://dashboard.saurav.page/mcp
+}
+
 main() {
   local os_type=$(detect_os)
 
@@ -54,6 +68,7 @@ main() {
     echo "Detected macOS, installing packages..."
     install_homebrew
     install_macos_packages
+    install_claude_mcp_servers
     ;;
   "linux")
     echo "NotImplementedError: Linux package installation not yet implemented"
