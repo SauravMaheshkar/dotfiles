@@ -2,7 +2,6 @@
 alias ..="cd .."
 alias c="clear"
 alias ls="ls -Alh --color=auto"
-alias fetch="fastfetch"
 
 # set homebrew path
 export PATH="/opt/homebrew/bin:$PATH"
