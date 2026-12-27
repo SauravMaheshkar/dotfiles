@@ -66,7 +66,11 @@ main() {
   run bun upgrade
   run claude update
   update_hf
-  run pi update --all
+
+  run uv cache prune
+  run bun pm cache rm
+  run npm cache clean --force
+  run npm cache npx rm --force
 
   review_claude_config
 
