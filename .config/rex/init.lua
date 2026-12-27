@@ -1,0 +1,2 @@
+-- Rex config. Migrated from Ghostty and iTerm2, neither of which had key bindings,
+-- so Rex's defaults stand as-is (cmd+k stays on the session picker).
