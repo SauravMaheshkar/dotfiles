@@ -9,14 +9,8 @@
 	fsmonitor = true
 	untrackedCache = true
 [gpg]
-	program = /opt/homebrew/bin/gpg
 	format = ssh
 [push]
 	autoSetupRemote = true
 [alias]
 	s = status
-[filter "lfs"]
-	required = true
-	clean = git-lfs clean -- %f
-	smudge = git-lfs smudge -- %f
-	process = git-lfs filter-process
