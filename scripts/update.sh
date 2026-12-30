@@ -23,7 +23,8 @@ clean_ds_store() {
   echo "==> removing .DS_Store files"
   find "$HOME" \
     \( -path "$HOME/Library/Containers" -o -path "$HOME/Library/Group Containers" \) -prune \
-    -o -type f -name .DS_Store -exec rm -f {} + 2>/dev/null
+    -o -type f -name .DS_Store -exec rm -f {} + ||
+    failed+=("remove .DS_Store files")
 }
 
 # hf only leaves ~/.agents alone when its skill isn't installed, so take the
